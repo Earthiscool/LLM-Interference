@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Models — GGUF files are gigabytes, never commit
+models/
+
+# Benchmark results — local data, not source code
+results/
+
+# Node
+dashboard/node_modules/
+dashboard/.next/
+
+# macOS
+.DS_Store
+
+# Environment
+.env
+.env.local
+.idea/
+dashboard/tsconfig.tsbuildinfo
